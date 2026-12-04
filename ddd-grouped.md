@@ -76,7 +76,7 @@ There have been many Developer! Developer! Developer! events over the years, spr
 | DDD North 11   | 2nd March 2024     |
 | DDD North 12   | 22nd February 2025 |
 | DDD North 13   | 28th February 2026 |
-| DDD North 14   | 17th February 2027 |
+| DDD North 14   | 27th February 2027 |
 {:.mdtable}
 
 ### DDD Reading [<i class="fa fa-globe"></i>](https://www.developerdeveloperdeveloper.com) [<i class="fa fa-brands fa-x-twitter"></i>](https://x.com/developerday)
