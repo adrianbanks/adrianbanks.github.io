@@ -15,7 +15,7 @@ There have been many Developer! Developer! Developer! events over the years, spr
 
 | **Event Name**             | **Event Date**      |
 | -------------------------- | ------------------- |
-|  DDD North 14              | 17th February 2027  |
+|  DDD North 14              | 27th February 2027  |
 |  DDD South West 15         | 24th April 2027     |
 |  DDD Melbourne 14          | 20th February 2027  |
 |  DDD Brisbane 14           | 5th December 2026   |
